@@ -1,0 +1,116 @@
+{
+	"geode": "4.10.2",
+	"gd": {
+		"win": "2.2074"
+	},
+	"version": "v0.5.0",
+	"id": "l4at.l4at-utils",
+	"name": "L4AT Utils",
+	"developer": "L4AT",
+	"description": "L4AT Utils: maintain gravity, auto moving wave spam, black orb UFO follow and orb spam. Menu key: K.",
+	"tags": [
+		"cheat",
+		"gameplay"
+	],
+	"settings": {
+		"menu-key": {
+			"name": "Menu key",
+			"description": "Press this key in a level to open the menu. Examples: K, F6, =",
+			"type": "string",
+			"default": "K"
+		},
+		"maintain-gravity": {
+			"name": "Maintain Gravity",
+			"type": "bool",
+			"default": false,
+			"description": "Ignore gravity flips (portals, pads, orbs) during the level."
+		},
+		"wave-spam": {
+			"name": "Auto Moving Wave Spam",
+			"type": "bool",
+			"default": false
+		},
+		"wave-green": {
+			"name": "Wave spam: green dash orbs",
+			"type": "bool",
+			"default": true
+		},
+		"wave-blue": {
+			"name": "Wave spam: blue orbs",
+			"type": "bool",
+			"default": true
+		},
+		"wave-pink": {
+			"name": "Wave spam: pink dash orbs",
+			"type": "bool",
+			"default": true
+		},
+		"ufo-follow": {
+			"name": "Auto Moving Black Orb UFO",
+			"type": "bool",
+			"default": false
+		},
+		"orb-spam": {
+			"name": "Auto Moving Orb Spam",
+			"type": "bool",
+			"default": false
+		},
+		"spam-blue": {
+			"name": "Orb spam: blue orbs",
+			"type": "bool",
+			"default": true
+		},
+		"spam-pink": {
+			"name": "Orb spam: pink dash orbs",
+			"type": "bool",
+			"default": true
+		},
+		"spam-range": {
+			"name": "Spam range (units)",
+			"description": "How far ahead of the player to start spamming near an orb. 30 units = 1 block.",
+			"type": "int",
+			"default": 90,
+			"min": 30,
+			"max": 600
+		},
+		"macro-safe": {
+			"name": "Clicks only (macro / xdBot)",
+			"description": "Only sends real clicks (no teleporting) so a macro recorder like xdBot can record and replay it. Overrides Lock on orb.",
+			"type": "bool",
+			"default": true
+		},
+		"lock-mode": {
+			"name": "Lock on orb (never leave)",
+			"description": "Pins the UFO to the orb's center height (teleports it). Only used when 'Clicks only' is off; cannot be recorded in a macro.",
+			"type": "bool",
+			"default": true
+		},
+		"lock-radius": {
+			"name": "Lock radius (units)",
+			"description": "Horizontal distance around the orb where the UFO stays locked. 30 units = 1 block.",
+			"type": "int",
+			"default": 60,
+			"min": 15,
+			"max": 300
+		},
+		"orb-id": {
+			"name": "Black orb object ID",
+			"description": "Object ID to follow. Default 1330. Check it in the editor if it does not react.",
+			"type": "int",
+			"default": 1330
+		},
+		"range": {
+			"name": "Look-ahead range (units)",
+			"description": "How far ahead of the UFO to look for an orb. 30 units = 1 block.",
+			"type": "int",
+			"default": 300,
+			"min": 60,
+			"max": 900
+		},
+		"hit-orb": {
+			"name": "Click the orb when centered",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
